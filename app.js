@@ -270,6 +270,3 @@ view.addEventListener("change", e => {
 addEventListener("hashchange", () => { confirmReset = false; render(); scrollTo(0, 0); });
 applyTheme();
 render();
-
-if ("serviceWorker" in navigator && !framed && location.protocol.startsWith("http"))
-  navigator.serviceWorker.register("sw.js").catch(() => {});
