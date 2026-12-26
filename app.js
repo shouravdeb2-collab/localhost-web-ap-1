@@ -207,6 +207,7 @@ function me() {
       ${check("unlock", "🔓 সব দিন খোলা রাখুন", S.unlock)}
     </div>
     <p class="muted">আপনার অগ্রগতি শুধু এই ডিভাইসেই জমা থাকে।</p>
+    <a class="btn ghost" href="privacy.html">🔒 গোপনীয়তা নীতি (Privacy Policy)</a>
     <button class="btn danger" data-act="reset">${confirmReset ? "নিশ্চিত? আবার চাপলে সব মুছে যাবে" : "অগ্রগতি মুছে নতুন করে শুরু করুন"}</button>`;
 }
 

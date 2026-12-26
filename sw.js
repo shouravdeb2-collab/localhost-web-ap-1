@@ -1,6 +1,6 @@
 // অফলাইনে চালানোর জন্য: আগে নেটওয়ার্ক, না পেলে cache
-const CACHE = "eng15-v1";
-const FILES = ["./", "index.html", "styles.css", "lessons.js", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
+const CACHE = "eng15-v2";
+const FILES = ["./", "index.html", "privacy.html","styles.css", "lessons.js", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))));
 self.addEventListener("fetch", e => {
